@@ -3,8 +3,8 @@ package com.example.logic;
 import static org.junit.jupiter.api.Assertions.*;
 
 import org.junit.jupiter.api.Test;
-
-class CalculatorTest {
+//zz合适一个
+//适一个he'shi'yi'gezzzhe'sh
 
 	@Test
     void testAdd() {
